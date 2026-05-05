@@ -1,0 +1,8 @@
+torch
+torchvision
+medmnist
+monai
+pandas
+scikit-learn
+matplotlib
+pytest
